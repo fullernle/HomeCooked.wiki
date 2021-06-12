@@ -1,0 +1,7 @@
+## Background
+
+HomeCooked was evolved from an idea that's sweeping Instagram.  Everyone knows of DoorDash, GrubHub, UberEats, but what do those all lack in common that HomeCooked specializes in? The ability to bring home cooked meals straight to your door.  There are a lot of cooks at home who are great at what they do, but are unable to financially support their dreams of owning a restaurant, a food truck, etc.  HomeCooked allows these talented cooks to achieve their dream of sharing their cuisine with the world, just without all the startup fees.  
+
+## Overview 
+
+HomeCooked will be a website similar to that of other food delivery services.  It will be a service that will allows users to search for scratch-made food around their area.  This will at first be secluded to the San Francisco-Bay Area, but hopefully, with time, be expanded to the national level (perhaps even international?). Users can find product listings, with specific hours of when they're made, how they're made, and how long it takes the cook to make it.  This allows users to pre-plan their orders. Once you schedule your meal, it will be made for you fresh.  No need in worrying about how long the current line is.  You'll know when they're creating their meals, and how long it'll take. Minus the delivery time, of course.  In future installments, we'd like the expand this idea to cover both sides of the user experience.  One being the current customer, but the other being the actual cooks. 
