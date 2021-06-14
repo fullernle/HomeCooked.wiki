@@ -7,5 +7,5 @@ HomeCooked is an idea manifested from 4 great minds.  Have you ever been in this
 ### The Design Documents: 
 * [Background and Overview](https://github.com/lefuller/HomeCooked/wiki/Background-and-Overview)
 * [Functionality and MVP](https://github.com/lefuller/HomeCooked/wiki/Functionality-and-MVP)
-* Technologies and Technical Challenges
-* Group Members and Work Breakdown 
+* [Technologies and Technical Challenges](https://github.com/lefuller/HomeCooked/wiki/Technologies-&-Technical-Challenges)
+* [Group Members and Work Breakdown] 
