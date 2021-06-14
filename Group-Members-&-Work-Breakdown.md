@@ -31,11 +31,11 @@
   * Start back-end for cart -> **Jonathan**
   * Start front-end for cart -> **Fuller/Dennis**
   * Start implementing search with Google API on front-end -> **Ibrahim Ali**
+
 #### Day 5
   * Make seed/demo data for application -> **Jonathan**
   * Refine search with Google API -> **Dennis/Ibrahim**
   * Clean up implementation of front-end -> **Fuller**
-#### Day 6
   * Complete Production README.md -> **Fuller**
   * Refine design and CSS -> **Dennis**
   * Finish testing and debugging -> **Everyone**
